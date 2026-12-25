@@ -1,5 +1,37 @@
 [
   {
+    "id": "c45b94e4955b",
+    "title": "James Carville pays rare compliment to Marco Rubio ahead of 2028 presidential race",
+    "source": "New York Post",
+    "source_url": "https://nypost.com",
+    "source_domain": "nypost.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbWFqaFg0T2VjbjVTNTRlRlVnQ1l0OVR4akNaSV9BNVIyU2pCc0NyQ2lxVFF2R2tYSjZNZ0RCWURONWJrbDU4OW13Nk81Z2xaZFVFYmdCTGItUXlVdHBRaUp1T3VzNVg2RmEyem5GWFd3TjVIY2FjUC1Uc3gxMXpHLWE2MWdScElzcHdEODYtc0VBYWZVbzl5SGYzOVdWVmxDeUtfQ25hWGNZTmdZbS1TcEh1WnZMR0ladmU4?oc=5",
+    "published": "2026-12-25T21:46:00+00:00",
+    "published_display": "Dec 25, 2026",
+    "query": "Vance president 2028",
+    "image": "",
+    "real_url": "",
+    "bias": "LR",
+    "topic": "2028 Race",
+    "region": "US"
+  },
+  {
+    "id": "b9704f449e75",
+    "title": "Inside Trump\u2019s Mar-a-Lago, a World Outside Washington\u2019s Reality",
+    "source": "Politics",
+    "source_url": "",
+    "source_domain": "",
+    "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+    "published": "2026-12-25T19:21:28+00:00",
+    "published_display": "Dec 25, 2026",
+    "query": "direct_feed",
+    "image": "",
+    "real_url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+    "bias": "C",
+    "topic": "General",
+    "region": "US"
+  },
+  {
     "id": "f3eb2c1e5c96",
     "title": "James Carville says Marco Rubio has &#x27;more skill than I thought&#x27; ahead of 2028 Republican race",
     "source": "Fox News",
@@ -32,6 +64,22 @@
     "region": "US"
   },
   {
+    "id": "7e5d1c219433",
+    "title": "VIDEO \u2014 Christmas Day: Pope Calls for &#x27;Renewed Awakening of Conscience&#x27; During Tech Advances",
+    "source": "Breitbart News",
+    "source_url": "",
+    "source_domain": "",
+    "link": "https://www.breitbart.com/faith/2026/12/25/video-christmas-day-pope-calls-for-renewed-awakening-of-conscience-during-tech-advances/",
+    "published": "2026-12-25T15:45:39+00:00",
+    "published_display": "Dec 25, 2026",
+    "query": "direct_feed",
+    "image": "https://media.breitbart.com/media/2026/12/AP26359344669304-640x335.png",
+    "real_url": "https://www.breitbart.com/faith/2026/12/25/video-christmas-day-pope-calls-for-renewed-awakening-of-conscience-during-tech-advances/",
+    "bias": "R",
+    "topic": "Tech & AI",
+    "region": "US"
+  },
+  {
     "id": "30d3c704ed87",
     "title": "Democrats, Republicans battle for narrative, solutions about economy and cost of living",
     "source": "Wtwcfox",
@@ -45,6 +93,22 @@
     "real_url": "",
     "bias": "?",
     "topic": "Economy",
+    "region": "US"
+  },
+  {
+    "id": "8b908b2d8f98",
+    "title": "King Charles III&#x27;s Christmas speech calls for compassion in age of rapid tech advances",
+    "source": "PBS News Hour",
+    "source_url": "",
+    "source_domain": "",
+    "link": "https://www.pbs.org/newshour/world/king-charles-iiis-christmas-speech-calls-for-compassion-in-age-of-rapid-tech-advances",
+    "published": "2026-12-25T13:31:16-05:00",
+    "published_display": "Dec 25, 2026",
+    "query": "direct_feed",
+    "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357626118681-1024x683.jpg",
+    "real_url": "https://www.pbs.org/newshour/world/king-charles-iiis-christmas-speech-calls-for-compassion-in-age-of-rapid-tech-advances",
+    "bias": "LL",
+    "topic": "Tech & AI",
     "region": "US"
   },
   {
@@ -766,6 +830,22 @@
     "bias": "LL",
     "topic": "General",
     "region": "US"
+  },
+  {
+    "id": "128724126ab6",
+    "title": "Jewish conservatives say JD Vance placating far Right as US vice president gets hit from both sides",
+    "source": "The Jerusalem Post",
+    "source_url": "https://www.jpost.com",
+    "source_domain": "www.jpost.com",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2RmZQOVRLSVJaa3hja0VOTW1nekRYdzBnRmFRTUtqRFJ2bkJEVjVJN0NFWUZ6ME1SZ0F4T2k4OHdZaUJoTS1EeThkNmJFUGFBWU16cmVTOUN2WEJfU2J5ekgwc0hsQTZGWWc?oc=5",
+    "published": "2026-12-24T05:24:43+00:00",
+    "published_display": "Dec 24, 2026",
+    "query": "Vice President Vance",
+    "image": "",
+    "real_url": "",
+    "bias": "LR",
+    "topic": "Healthcare",
+    "region": "International"
   },
   {
     "id": "48f90ac13949",
