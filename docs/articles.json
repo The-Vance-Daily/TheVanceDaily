@@ -16,6 +16,22 @@
     "region": "US"
   },
   {
+    "id": "96560348f1f6",
+    "title": "Trump marks Christmas with holiday greetings and political grievances",
+    "source": "CBS News",
+    "source_url": "",
+    "source_domain": "",
+    "link": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/",
+    "published": "2026-12-25T19:40:51-05:00",
+    "published_display": "Dec 25, 2026",
+    "query": "direct_feed",
+    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/600201f9-4029-4ace-9c77-b5ea80cb59e4/thumbnail/1200x630/fb341b9cbac58f3f1516b0081b8af309/cbsn-fusion-trump-marks-christmas-with-holiday-greetings-and-political-grievances-thumbnail.jpg",
+    "real_url": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/",
+    "bias": "LL",
+    "topic": "General",
+    "region": "US"
+  },
+  {
     "id": "b9704f449e75",
     "title": "Inside Trump\u2019s Mar-a-Lago, a World Outside Washington\u2019s Reality",
     "source": "Politics",
@@ -1100,6 +1116,22 @@
     "image": "",
     "real_url": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
     "bias": "C",
+    "topic": "2028 Race",
+    "region": "US"
+  },
+  {
+    "id": "8610135f34ec",
+    "title": "Rubio Donors See a 2028 Opening as Vance Struggles to Unify Republicans",
+    "source": "The New York Times",
+    "source_url": "https://www.nytimes.com",
+    "source_domain": "www.nytimes.com",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa0F1SmliNHBkbWotWkdBZDQxVC1FWnNMM1dTUXM2blZyRXNPRU9ZSFJ4Sl9uLXF5RHFRZGcweXlDX2Y1eVVvNmZJNS1ZNXhhMXpTdXoyT1BKeml3dXdDbGlzbDZFXzRGbS1kSnFnYWl3TEp2bVFLdjJ0d1Z4VnRxbQ?oc=5",
+    "published": "2026-12-23T20:24:42+00:00",
+    "published_display": "Dec 23, 2026",
+    "query": "JD Vance",
+    "image": "",
+    "real_url": "",
+    "bias": "LL",
     "topic": "2028 Race",
     "region": "US"
   },
@@ -2668,6 +2700,22 @@
     "image": "",
     "real_url": "https://www.theblaze.com/news/democrat-majority-dei-office-house",
     "bias": "R",
+    "topic": "Domestic",
+    "region": "US"
+  },
+  {
+    "id": "520925a6ba4c",
+    "title": "JD Vance says GOP has to retain Congress by addressing economic issues",
+    "source": "New York Post",
+    "source_url": "https://nypost.com",
+    "source_domain": "nypost.com",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcnlPc3pxVWVnUWhVXzNhZzdPMWV3RE9JR01lbndaUFF1VzFWT21WbjRvU29ZNUhPeFpDRXpsTmpXcEViV1hOc2c3MkxjSmFuX1hodEFBM0NncG5xQjlMN2ZBR2tJUkJtY0VJcG9tTFV0TXFNQ2lYQXphaS0zTzIyN00tN19DanRzQnRTLTZBVko3bms3OW0zbzBCdW5SQzN2RnVNS1R4a2pMX0N6R3p2TEh2SQ?oc=5",
+    "published": "2026-12-22T21:06:00+00:00",
+    "published_display": "Dec 22, 2026",
+    "query": "Vance economy",
+    "image": "",
+    "real_url": "",
+    "bias": "LR",
     "topic": "Domestic",
     "region": "US"
   },
